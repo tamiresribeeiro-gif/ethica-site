@@ -23,11 +23,11 @@ document.getElementById('ano').textContent = new Date().getFullYear();
     var f = this, nome = f.nome.value.trim(), email = f.email.value.trim(), msg = f.mensagem.value.trim();
     var faltam = [];
     if (!nome) faltam.push('nome');
-    if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) faltam.push('e-mail válido');
+    if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) faltam.push('e-mail válido');
     if (!msg) faltam.push('mensagem');
     if (faltam.length) { alert('Preencha: ' + faltam.join(', ') + '.'); return; }
     var texto = 'Olá, vim pelo site da ĒTHICA.\n\n' +
-      'Nome: ' + nome + '\nE-mail: ' + email +
+      'Nome: ' + nome + (email ? '\nE-mail: ' + email : '') +
       (f.telefone.value.trim() ? '\nTelefone: ' + f.telefone.value.trim() : '') +
       '\nAssunto: ' + f.assunto.value + '\n\n' + msg;
     window.open('https://wa.me/5547992559213?text=' + encodeURIComponent(texto), '_blank', 'noopener');

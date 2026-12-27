@@ -1282,3 +1282,22 @@ main > section.bg-suave:last-child .outros{margin-bottom:56px}
 .texto-legal li{margin-bottom:8px}
 .texto-legal a{color:var(--marinho)}
 .texto-legal .atualizado{font-size:14px;color:var(--cinza);margin-top:40px}
+
+/* ===== Dúvidas por assunto ===== */
+.faq-temas{display:grid;grid-template-columns:1fr 1fr;gap:56px 64px;margin-top:56px;align-items:start}
+.faq-tema{font-family:var(--serifa);font-size:28px;font-weight:600;line-height:1.15;color:var(--ouro);padding-bottom:14px;border-bottom:1px solid rgba(217,191,122,.45)}
+.faq-temas .acc-item summary{font-size:17px;padding:18px 0}
+.faq-temas .acc-item p{padding-right:24px;font-size:16px}
+.faq-clara{padding:110px 0}
+.faq-clara .acc{max-width:900px;margin:44px auto 0}
+.faq-clara .acc-item{border-bottom-color:var(--linha)}
+.faq-clara .acc-item summary{color:var(--marinho);font-size:18px}
+.faq-clara .acc-item summary:hover,.faq-clara .acc-item summary svg{color:var(--dourado)}
+.faq-clara .acc-item p{color:#3d4656;font-weight:400}
+.faq-todas{text-align:center;margin-top:36px}
+.faq-todas a{color:var(--marinho);font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--dourado)}
+.at-foto{margin:18px 0 0}
+.at-foto img{display:block;width:100%;height:auto;border-radius:3px}
+.at-foto figcaption{margin-top:8px;font-size:14px;color:var(--cinza);transition:color .4s}
+.at-lista li:hover .at-foto figcaption{color:#c6d2e6}
+@media (max-width:900px){.faq-temas{grid-template-columns:1fr;gap:44px}.faq-clara{padding:80px 0}}
